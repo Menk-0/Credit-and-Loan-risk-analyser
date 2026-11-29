@@ -1,4 +1,4 @@
-# CrediScope – Smart Credit & Loan Risk Analyzer
+# Smart Credit & Loan Risk Analyzer
 
 A machine-learning-based academic project that analyzes borrower profiles, evaluates proposed loan affordability, and generates credit-risk assessment reports.
 
